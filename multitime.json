@@ -1,0 +1,58 @@
+{
+  "parameters": {
+    "mu": 0.02,
+    "gamma": 0.08,
+    "delta": 0.1,
+    "alpha": 0.5,
+    "T": 10.0,
+    "rho": 0.6
+  },
+  "nominal": {
+    "A0": -0.026895311498702633,
+    "D0": -0.05543015575598309,
+    "B0": -0.010604636591478697,
+    "rho_reconstructed": 0.6,
+    "sensitivity_time5": 0.11872748444041376,
+    "identity_defect": 0.0
+  },
+  "zero_initial_contrast": {
+    "A0": 0.0,
+    "S2_0": "28447/5447680",
+    "sensitivity_time5": 0.1038110371027618
+  },
+  "symmetric": {
+    "sensitivity_time5": 0.0
+  },
+  "table1_medians_eps_1e-5": {
+    "nominal": {
+      "Time 5": 0.003099674554814136,
+      "Time 10": 0.0007879849239045278,
+      "Four times": 0.0011108602480398022
+    },
+    "A0=0": {
+      "Time 5": 0.0031397299989813776,
+      "Time 10": 0.0005907845398684941,
+      "Four times": 0.0008507171498700616
+    }
+  },
+  "designs": {
+    "Time 5": [
+      5.0
+    ],
+    "Time 10": [
+      10.0
+    ],
+    "Four times": [
+      1.0,
+      2.5,
+      5.0,
+      10.0
+    ]
+  },
+  "search_interval": [
+    1.4,
+    1.95
+  ],
+  "perturbation_seed": 20261031,
+  "perturbation_directions": 48
+}
